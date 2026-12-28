@@ -16,7 +16,7 @@
 
 <p align="center">
   <a href="https://github.com/yashkapadi12/devops-portfolio"><img src="https://img.shields.io/badge/Portfolio-DevOps-36BCF7?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://yashgkapadi.icu"><img src="https://img.shields.io/badge/Site-yashgkapadi.icu-111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+ 
   <a href="https://www.linkedin.com/in/yash03kapadi/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
